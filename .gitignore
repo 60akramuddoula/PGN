@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+checkpoints/
+results/
+*.npy
+*.pt
+CiteSeer/
+PubMed/
+Cora/
+computers/
+datasets/AIDS/
+datasets/DD/
+datasets/PROTEINS/
+datasets/Mutagenicity/
